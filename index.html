@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sümeyye Çınar | Bulut Bilişim & Siber Güvenlik Portfolyosu</title>
+    <meta name="description" content="Sümeyye Çınar - Bulut Bilişim Operatörlüğü, Siber Güvenlik, Adli Bilişim ve IoT Geliştirme Portfolyosu.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased selection:bg-cyan-500/30 selection:text-cyan-300">
+
+    <!-- Arka Plan Efektleri -->
+    <div class="bg-grid"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <!-- Navigasyon -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-bracket">&lt;</span>Sümeyye<span class="logo-accent">.dev</span><span class="logo-bracket">/&gt;</span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#hakkimda" class="nav-link">Hakkımda</a>
+                <a href="#yetenekler" class="nav-link">Yetenekler</a>
+                <a href="#projeler" class="nav-link">Projeler & Lablar</a>
+                <a href="#egitim" class="nav-link">Eğitim</a>
+                <a href="#iletisim" class="nav-link btn-nav">İletişim</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menüyü Aç">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Bölümü -->
+        <section class="hero" id="anasayfa">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span>Bulut Güvenliği & Adli Bilişim Odaklı</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Merhaba, ben <span class="gradient-text">Sümeyye Çınar</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Bulut Bilişim Operatörü &amp; <span class="typing-text" id="typing-text">Siber Güvenlik Tutkunu</span>
+                    </h2>
+                    <p class="hero-desc">
+                        Bulut altyapıları, zararlı yazılım analizi, dijital adli bilişim ve IoT sistemleri üzerine uzmanlaşan; sistemlerin derinliklerini analiz edip güvenli çözümler üreten teknoloji geliştiricisi.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projeler" class="btn btn-primary">
+                            <i class="fa-solid fa-terminal"></i> Çalışmalarımı İncele
+                        </a>
+                        <a href="#iletisim" class="btn btn-secondary">
+                            <i class="fa-regular fa-paper-plane"></i> İletişime Geç
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">Cloud &amp; Sec</span>
+                            <span class="stat-label">Odak Alanı</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-num">DFIR</span>
+                            <span class="stat-label">Adli Bilişim &amp; Analiz</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-num">Python &amp; C</span>
+                            <span class="stat-label">Sistem &amp; Veri</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Terminal Kartı -->
+                <div class="hero-visual">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="terminal-title">sumeyye@cloud-sec-lab:~</span>
+                        </div>
+                        <div class="terminal-body" id="terminal-body">
+                            <div class="term-line"><span class="prompt">$</span> whoami</div>
+                            <div class="term-output">sumeyye_cinar // Cloud Computing &amp; Cyber Security</div>
+                            <div class="term-line"><span class="prompt">$</span> cat skills.json</div>
+                            <div class="term-output code-block">
+{
+  "cloud_virtualization": ["VirtualBox", "Linux", "Windows Server", "Cloud Ops"],
+  "cyber_forensics": ["Autopsy", "Volatility", "Magnet RAM Capture", "CyberChef"],
+  "programming": ["Python (FastAPI, Pandas, NumPy)", "C", "SQL"],
+  "iot_hardware": ["ESP32", "Sensör Entegrasyonu"]
+}
+                            </div>
+                            <div class="term-line"><span class="prompt">$</span> ./check_status.sh</div>
+                            <div class="term-output success">[OK] Analitik düşünce aktif. Yeni projelere hazır!</div>
+                            <div class="term-line"><span class="prompt">$</span> <span class="cursor">_</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hakkımda Bölümü -->
+        <section class="section" id="hakkimda">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01 // PROFİL</span>
+                    <h2 class="section-title">Hakkımda</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card main-about">
+                        <p>
+                            Mehmet Akif Ersoy Üniversitesi Teknik Bilimler Meslek Yüksekokulu <strong>Bulut Bilişim Operatörlüğü</strong> 2. sınıf öğrencisiyim. Akademik eğitimim süresince yalnızca bulut sistemlerinin kurulumu ve yönetimiyle yetinmeyip, bu sistemlerin güvenliği, veri analitiği ve donanım entegrasyonu üzerine yoğunlaştım.
+                        </p>
+                        <p>
+                            Özellikle <strong>Siber Güvenlik</strong>, <strong>Zararlı Yazılım Analizi (Malware Analysis)</strong> ve <strong>Dijital Adli Bilişim (Digital Forensics)</strong> alanlarında laboratuvar çalışmaları yürütüyor; izole sanal ortamlarda sistem davranışlarını, bellek dökümlerini ve ağ trafiğini incelemekten keyif alıyorum.
+                        </p>
+                        <p>
+                            Kariyer hedefim; mezuniyet sonrasında bulut bilişim ekosisteminde siber güvenlik ve adli bilişim uzmanı olarak kritik altyapıların korunmasına katkı sağlamak.
+                        </p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-box">
+                            <i class="fa-solid fa-shield-halved highlight-icon"></i>
+                            <h3>Savunma &amp; Analiz</h3>
+                            <p>RAM imajı alma, disk analizi ve zararlı yazılım davranış tespiti üzerine uygulamalı deneyim.</p>
+                        </div>
+                        <div class="highlight-box">
+                            <i class="fa-solid fa-cloud highlight-icon"></i>
+                            <h3>Bulut &amp; Sunucu</h3>
+                            <p>Kali Linux ve Windows Server ortamlarında sanallaştırma, ağ yapılandırma ve servis yönetimi.</p>
+                        </div>
+                        <div class="highlight-box">
+                            <i class="fa-solid fa-microchip highlight-icon"></i>
+                            <h3>Yazılım &amp; IoT</h3>
+                            <p>Python ve C ile algoritmik problem çözme, API geliştirme ve ESP32 tabanlı donanım projeleri.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Yetenekler Bölümü -->
+        <section class="section section-alt" id="yetenekler">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02 // TEKNİK YETKİNLİKLER</span>
+                    <h2 class="section-title">Yetenek &amp; Araç Seti</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Kategori 1 -->
+                    <div class="skill-card">
+                        <div class="skill-card-header">
+                            <div class="skill-icon cyan"><i class="fa-solid fa-user-secret"></i></div>
+                            <h3>Siber Güvenlik &amp; Adli Bilişim</h3>
+                        </div>
+                        <p class="skill-card-desc">Dijital delil inceleme, bellek analizi ve zararlı yazılım tespiti araçları.</p>
+                        <div class="skill-tags">
+                            <span class="tag">Autopsy</span>
+                            <span class="tag">Volatility</span>
+                            <span class="tag">Magnet RAM Capture</span>
+                            <span class="tag">Malware Analysis</span>
+                            <span class="tag">CyberChef</span>
+                            <span class="tag">Kali Linux</span>
+                        </div>
+                    </div>
+
+                    <!-- Kategori 2 -->
+                    <div class="skill-card">
+                        <div class="skill-card-header">
+                            <div class="skill-icon purple"><i class="fa-solid fa-code"></i></div>
+                            <h3>Programlama &amp; Veri Analizi</h3>
+                        </div>
+                        <p class="skill-card-desc">Nesne yönelimli programlama, backend servisleri ve veri manipülasyonu.</p>
+                        <div class="skill-tags">
+                            <span class="tag">Python (OOP)</span>
+                            <span class="tag">C Programlama</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">Pandas &amp; NumPy</span>
+                            <span class="tag">Veri Yapıları</span>
+                            <span class="tag">Git &amp; GitHub</span>
+                        </div>
+                    </div>
+
+                    <!-- Kategori 3 -->
+                    <div class="skill-card">
+                        <div class="skill-card-header">
+                            <div class="skill-icon emerald"><i class="fa-solid fa-server"></i></div>
+                            <h3>Bulut, Sistem &amp; Veritabanı</h3>
+                        </div>
+                        <p class="skill-card-desc">Sanallaştırma altyapıları, sunucu yönetimi ve ilişkisel veritabanı tasarımı.</p>
+                        <div class="skill-tags">
+                            <span class="tag">Bulut Bilişim Operasyonları</span>
+                            <span class="tag">Oracle VirtualBox</span>
+                            <span class="tag">Windows Server 2016</span>
+                            <span class="tag">SQL &amp; SQLite</span>
+                            <span class="tag">High-Performance Computing</span>
+                        </div>
+                    </div>
+
+                    <!-- Kategori 4 -->
+                    <div class="skill-card">
+                        <div class="skill-card-header">
+                            <div class="skill-icon amber"><i class="fa-solid fa-microchip"></i></div>
+                            <h3>IoT &amp; Donanım Prototipleme</h3>
+                        </div>
+                        <p class="skill-card-desc">Mikrodenetleyici tabanlı sensör ağları ve gömülü sistem uygulamaları.</p>
+                        <div class="skill-tags">
+                            <span class="tag">ESP32</span>
+                            <span class="tag">Sensör Entegrasyonu</span>
+                            <span class="tag">Gömülü Sistemler</span>
+                            <span class="tag">Donanım Prototipleme</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projeler & Laboratuvar Çalışmaları -->
+        <section class="section" id="projeler">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03 // PORTFOLYO</span>
+                    <h2 class="section-title">Öne Çıkan Projeler &amp; Lablar</h2>
+                </div>
+
+                <!-- Filtre Butonları -->
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">Tümü</button>
+                    <button class="filter-btn" data-filter="security">Siber Güvenlik &amp; Adli Bilişim</button>
+                    <button class="filter-btn" data-filter="software">Yazılım &amp; Veri</button>
+                    <button class="filter-btn" data-filter="iot">IoT &amp; Sistem</button>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Proje 1 -->
+                    <article class="project-card" data-category="security">
+                        <div class="project-top">
+                            <span class="project-folder"><i class="fa-regular fa-folder-open"></i></span>
+                            <span class="project-badge">Adli Bilişim</span>
+                        </div>
+                        <h3 class="project-title">Bellek (RAM) ve Disk İmajı Adli Analiz Labı</h3>
+                        <p class="project-desc">
+                            Magnet RAM Capture ile elde edilen canlı sistem bellek dökümlerinin Volatility ile incelenmesi ve Autopsy üzerinde disk imajlarından silinmiş veri/artefakt kurtarma simülasyonları.
+                        </p>
+                        <div class="project-tech">
+                            <span>Volatility</span>
+                            <span>Autopsy</span>
+                            <span>Magnet RAM Capture</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 2 -->
+                    <article class="project-card" data-category="security">
+                        <div class="project-top">
+                            <span class="project-folder"><i class="fa-solid fa-biohazard"></i></span>
+                            <span class="project-badge">Malware Analysis</span>
+                        </div>
+                        <h3 class="project-title">İzole Sanal Ağda Zararlı Yazılım Analizi</h3>
+                        <p class="project-desc">
+                            VirtualBox üzerinde izole edilmiş Windows Server 2016 ve Kali Linux sanal makineleri arasında şüpheli dosyaların statik/dinamik analizi ve CyberChef ile veri çözme işlemleri.
+                        </p>
+                        <div class="project-tech">
+                            <span>Kali Linux</span>
+                            <span>Windows Server</span>
+                            <span>VirtualBox</span>
+                            <span>CyberChef</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 3 -->
+                    <article class="project-card" data-category="software">
+                        <div class="project-top">
+                            <span class="project-folder"><i class="fa-solid fa-utensils"></i></span>
+                            <span class="project-badge">C Programlama</span>
+                        </div>
+                        <h3 class="project-title">Gıda İsrafını Önleme &amp; Raf Ömrü Takip Sistemi</h3>
+                        <p class="project-desc">
+                            36 farklı yemeğin oda sıcaklığı, buzdolabı ve derin dondurucudaki bozulma sürelerini takip eden; gıda israfını azaltmayı ve sokak hayvanlarına güvenli mama ulaştırmayı hedefleyen menü tabanlı C uygulaması.
+                        </p>
+                        <div class="project-tech">
+                            <span>C</span>
+                            <span>Algoritma</span>
+                            <span>Veri Yapıları</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 4 -->
+                    <article class="project-card" data-category="software">
+                        <div class="project-top">
+                            <span class="project-folder"><i class="fa-solid fa-bolt"></i></span>
+                            <span class="project-badge">Backend &amp; Veri</span>
+                        </div>
+                        <h3 class="project-title">FastAPI &amp; SQLite Veri Yönetim Servisi</h3>
+                        <p class="project-desc">
+                            Python FastAPI çatısı kullanılarak geliştirilen yüksek performanslı RESTful API mimarisi, SQLite ilişkisel veritabanı sorguları ve Pandas/NumPy ile veri işleme modülleri.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>SQLite</span>
+                            <span>Pandas</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 5 -->
+                    <article class="project-card" data-category="iot">
+                        <div class="project-top">
+                            <span class="project-folder"><i class="fa-solid fa-wifi"></i></span>
+                            <span class="project-badge">IoT Prototip</span>
+                        </div>
+                        <h3 class="project-title">ESP32 Tabanlı Akıllı Sensör İzleme Sistemi</h3>
+                        <p class="project-desc">
+                            ESP32 mikrodenetleyicisi ve çevresel sensörler kullanılarak gerçek zamanlı veri toplama, seri haberleşme ve bulut tabanlı izleme senaryoları için geliştirilen donanım prototipi.
+                        </p>
+                        <div class="project-tech">
+                            <span>ESP32</span>
+                            <span>IoT</span>
+                            <span>Sensörler</span>
+                        </div>
+                    </article>
+
+                    <!-- Proje 6 -->
+                    <article class="project-card" data-category="iot">
+                        <div class="project-top">
+                            <span class="project-folder"><i class="fa-solid fa-network-wired"></i></span>
+                            <span class="project-badge">Sistem &amp; HPC</span>
+                        </div>
+                        <h3 class="project-title">Yüksek Başarımlı Hesaplama &amp; Sanallaştırma Mimarisi</h3>
+                        <p class="project-desc">
+                            Bulut bilişim operasyonları kapsamında çoklu sanal makine orkestrasyonu, kaynak yönetimi ve yüksek başarımlı hesaplama (HPC) temelleri üzerine laboratuvar uygulamaları.
+                        </p>
+                        <div class="project-tech">
+                            <span>Cloud Ops</span>
+                            <span>HPC</span>
+                            <span>Linux</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eğitim & Sertifikalar -->
+        <section class="section section-alt" id="egitim">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">04 // AKADEMİK &amp; GELİŞİM</span>
+                    <h2 class="section-title">Eğitim &amp; Sertifikalar</h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 - 2027 (Devam Ediyor)</span>
+                            <h3>Bulut Bilişim Operatörlüğü (Ön Lisans)</h3>
+                            <h4>Mehmet Akif Ersoy Üniversitesi — Teknik Bilimler MYO</h4>
+                            <p>Bulut altyapıları, Python &amp; C programlama, SQL veritabanı yönetimi, zararlı yazılım analizi, dijital adli bilişim, yüksek başarımlı hesaplama ve IoT sistemleri üzerine örgün eğitim.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2026</span>
+                            <h3>İş Sağlığı ve Güvenliği Sertifikası</h3>
+                            <h4>Mehmet Akif Ersoy Üniversitesi</h4>
+                            <p>Çalışma ortamı güvenliği, risk analizi ve iş sağlığı standartları eğitim programı başarıyla tamamlandı.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Sürekli Gelişim</span>
+                            <h3>Python Veri Bilimi &amp; Algoritma Çalışmaları</h3>
+                            <h4>FreeCodeCamp &amp; Bireysel Laboratuvarlar</h4>
+                            <p>Nesne yönelimli programlama, veri yapıları, Pandas ve NumPy kütüphaneleri ile uygulamalı yazılım geliştirme.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- İletişim Bölümü -->
+        <section class="section" id="iletisim">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <span class="section-tag">05 // BAĞLANTI KUR</span>
+                        <h2 class="section-title">Birlikte Çalışalım</h2>
+                        <p>
+                            Bulut bilişim, siber güvenlik veya adli bilişim alanlarında staj fırsatları, proje iş birlikleri veya teknik sohbetler için bana ulaşabilirsiniz.
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>Burdur / Kayseri, Türkiye</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <span>MAKÜ — Bulut Bilişim Operatörlüğü</span>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-btn">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-btn">
+                                <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                            </a>
+                            <a href="mailto:iletisim@sumeyyecinar.dev" class="social-btn">
+                                <i class="fa-solid fa-envelope"></i> E-posta
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Adınız Soyadınız</label>
+                            <input type="text" id="name" name="name" placeholder="Örn: Ahmet Yılmaz" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-posta Adresiniz</label>
+                            <input type="email" id="email" name="email" placeholder="ornek@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mesajınız</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Proje, staj veya iş birliği hakkında mesajınız..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">
+                            <i class="fa-solid fa-paper-plane"></i> Mesaj Gönder
+                        </button>
+                        <p class="form-feedback" id="form-feedback"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year">2026</span> Sümeyye Çınar. Tüm hakları saklıdır.</p>
+            <p class="footer-tech">Cloudflare Pages üzerinde barındırılmak üzere tasarlandı <span class="text-cyan">⚡</span></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
